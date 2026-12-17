@@ -4,8 +4,8 @@
 export const SITE = {
   name: "Thunder Stallion",
   tagline: "Discover. Track. Ride.",
-  adminTelegram: process.env.NEXT_PUBLIC_ADMIN_TELEGRAM || "@Stallion_CEO",
-  adminTelegramUrl: process.env.NEXT_PUBLIC_ADMIN_TELEGRAM_URL || "https://t.me/Stallion_CEO",
+  adminTelegram: process.env.NEXT_PUBLIC_ADMIN_TELEGRAM || "@Stallion_CN",
+  adminTelegramUrl: process.env.NEXT_PUBLIC_ADMIN_TELEGRAM_URL || "https://t.me/Stallion_CN",
   reviewTime: "48h",
   community: [
     { label: "Telegram KOLs", href: "https://t.me/STALLION_KOLS", kind: "tg" },
